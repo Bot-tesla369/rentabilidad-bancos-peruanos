@@ -1,0 +1,4 @@
+Fuente: BCRPData
+Serie: Indicadores de las empresas bancarias - Utilidad acumulada - Ripley (millones S/)
+URL: https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07777EM/json/2010-1/2026-12/esp
+Fecha de descarga: 2026-12-05

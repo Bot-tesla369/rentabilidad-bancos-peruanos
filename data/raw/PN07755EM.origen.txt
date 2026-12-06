@@ -1,0 +1,4 @@
+Fuente: BCRPData
+Serie: Indicadores de las empresas bancarias - Gastos Operativos / Margen Financiero e Ingreso Neto Por Servicios Financieros (%) - MiBanco
+URL: https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07755EM/json/2010-1/2026-12/esp
+Fecha de descarga: 2026-12-05

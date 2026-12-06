@@ -1,0 +1,4 @@
+Fuente: BCRPData
+Serie: Indicadores de las empresas bancarias - Colocaciones - Participación (%) - ICBC
+URL: https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07709EM/json/2010-1/2026-12/esp
+Fecha de descarga: 2026-12-05
